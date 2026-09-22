@@ -1869,3 +1869,186 @@ Public-sector and licensed occupations may not require credentials whose registe
 - **Integration Target:** Core §5 + Simulation V6 — distributional outcomes in regime comparison (extends EDU-13)
 
 Every education-finance mechanism — loan structures, guarantee schemes, funding formulas, subsidy instruments — shall be stress-tested in the Civilization Simulation against distributional outcomes, not just aggregate ROI: underemployment, default, and debt-distress concentrations by socioeconomic stratum and by group, with the lower-SES and Black-borrower concentrations as the calibration case. A mechanism that passes the aggregate test while concentrating default and distress in the bottom quartile fails and may not be adopted or renewed. The test is wired to the regime comparison of Simulation V6: distributional failure is scored as a stability cost on the social-fabric metrics, because the regressive concentration of credential-market dysfunction is the transmission channel through which a growth-positive policy degrades the democratic substrate. This principle extends EDU-13 (Cognitive Justice Audit) from curriculum into finance.
+
+### Competing Legal Orders Domain Principles
+
+#### **[CLO-1] Civic Order Neutrality Boundary**
+- **Original ID:** DP-CLO-1
+- **Priority:** P1
+- **Source Section:** §4.1 in [09-competing-legal-orders-ideological-violence-priority-gap.md](file:///d:/GitHub/Algorapolis/research/priority-gaps/09-competing-legal-orders-ideological-violence-priority-gap.md)
+- **Integration Target:** Layer 3 Core Kernel — practice/jurisdiction boundary
+
+The state protects individual belief and private communal practice absolutely. However, all instruments attempting to convert comprehensive religious or political doctrine into binding civic legal authority—including faith-graded citizenship status, parallel criminal jurisdiction, or legal penalties for apostasy/heresy—are void per se.
+
+#### **[CLO-2] Pre-Emption Register (The Ontario Rule)**
+- **Original ID:** DP-CLO-2
+- **Priority:** P1
+- **Source Section:** §4.1 in [09-competing-legal-orders-ideological-violence-priority-gap.md](file:///d:/GitHub/Algorapolis/research/priority-gaps/09-competing-legal-orders-ideological-violence-priority-gap.md)
+- **Integration Target:** Layer 3 Core Kernel — pre-emptive arbitration voiding
+
+The Sovereign Logic Engine (SLE) maintains a pre-emption register that automatically voids any legislative or contractual instrument attempting to establish parallel faith-based arbitration in family, criminal, or constitutional law at the announcement stage before institutionalization occurs. Pre-emption is statutory and threat-agnostic.
+
+#### **[CLO-3] Mediation Void Rule**
+- **Original ID:** DP-CLO-3
+- **Priority:** P1
+- **Source Section:** §4.1 in [09-competing-legal-orders-ideological-violence-priority-gap.md](file:///d:/GitHub/Algorapolis/research/priority-gaps/09-competing-legal-orders-ideological-violence-priority-gap.md)
+- **Integration Target:** Layer 3 Core Kernel — non-binding religious mediation
+
+Voluntary religious or ideological mediation is strictly non-binding in public, family, and criminal law. Consent cannot convert a religious tribunal ruling into an enforceable judicial award.
+
+#### **[CLO-4] Exit-Rights Infrastructure**
+- **Original ID:** DP-CLO-4
+- **Priority:** P1
+- **Source Section:** §4.1 in [09-competing-legal-orders-ideological-violence-priority-gap.md](file:///d:/GitHub/Algorapolis/research/priority-gaps/09-competing-legal-orders-ideological-violence-priority-gap.md)
+- **Integration Target:** Layer 3 Core Kernel — zero-cost exit & apostasy firewall
+
+The state guarantees zero-cost legal, economic, and physical exit pathways from any protected religious or communal order. Exit, apostasy, or non-belief carries zero legal consequence or civic status change.
+
+#### **[CLO-5] Doctrine-Blind Symmetry Binding**
+- **Original ID:** DP-CLO-5
+- **Priority:** P1
+- **Source Section:** §4.1 in [09-competing-legal-orders-ideological-violence-priority-gap.md](file:///d:/GitHub/Algorapolis/research/priority-gaps/09-competing-legal-orders-ideological-violence-priority-gap.md)
+- **Integration Target:** Layer 3 Core Kernel — 6 symmetry test auditing
+
+Every competing-legal-order rule applies identically across all comprehensive doctrines (Islamic, Christian-nationalist, Haredi, Hindutva, Sikh, state-atheist). Each rule ships with a published symmetry ledger passing the six tests (reversal, instrument, third-party harm, exit, funding, transnational export).
+
+#### **[CLO-6] Exemption Ratchet Clock**
+- **Original ID:** DP-CLO-6
+- **Priority:** P2
+- **Source Section:** §4.1 in [09-competing-legal-orders-ideological-violence-priority-gap.md](file:///d:/GitHub/Algorapolis/research/priority-gaps/09-competing-legal-orders-ideological-violence-priority-gap.md)
+- **Integration Target:** Layer 3 Core Kernel — time-boxed accommodation resets
+
+All statutory accommodations or exemptions granted to religious/cultural groups are strictly time-boxed, requiring legislative supermajority re-authorization on a fixed clock and automatic re-scoring at projected population shares.
+
+#### **[CLO-7] Implementation Ladder Authorization**
+- **Original ID:** DP-CLO-7
+- **Priority:** P2
+- **Source Section:** §4.1 in [09-competing-legal-orders-ideological-violence-priority-gap.md](file:///d:/GitHub/Algorapolis/research/priority-gaps/09-competing-legal-orders-ideological-violence-priority-gap.md)
+- **Integration Target:** Layer 3 Core Kernel — quorum-integrity amendment locks
+
+Enactment of any comprehensive-doctrine instrument requires constitutional-amendment level authorization under strict quorum-integrity preconditions (anti-purge, anti-intimidation).
+
+#### **[CLO-8] Funding Symmetry**
+- **Original ID:** DP-CLO-8
+- **Priority:** P2
+- **Source Section:** §4.1 in [09-competing-legal-orders-ideological-violence-priority-gap.md](file:///d:/GitHub/Algorapolis/research/priority-gaps/09-competing-legal-orders-ideological-violence-priority-gap.md)
+- **Integration Target:** Layer 4 Economics & Layer 3 Governance — civic equality funding gates
+
+No public funds or tax-exempt status shall be granted to institutions that deny civic equality or exit rights. Dark-money ideological financing is prohibited.
+
+### Ideological Violence Domain Principles
+
+#### **[IV-1] Actions-Not-Beliefs Threshold**
+- **Original ID:** DP-IV-1
+- **Priority:** P1
+- **Source Section:** §4.2 in [09-competing-legal-orders-ideological-violence-priority-gap.md](file:///d:/GitHub/Algorapolis/research/priority-gaps/09-competing-legal-orders-ideological-violence-priority-gap.md)
+- **Integration Target:** Layer 6 Security Kernel — Brandenburg-Holder threshold codification
+
+Codifying the Brandenburg-Holder line into the SLE kernel: criminal prosecution is restricted strictly to material coordination, funding, recruitment, preparation, and execution of violence—never belief or pure political advocacy.
+
+#### **[IV-2] Threat-Agnostic Binding & Symmetry Telemetry**
+- **Original ID:** DP-IV-2
+- **Priority:** P1
+- **Source Section:** §4.2 in [09-competing-legal-orders-ideological-violence-priority-gap.md](file:///d:/GitHub/Algorapolis/research/priority-gaps/09-competing-legal-orders-ideological-violence-priority-gap.md)
+- **Integration Target:** Layer 6 Security Kernel — symmetric enforcement auditing
+
+Anti-extremism statutes apply identical legal definitions across all ideology classes. The state must publish real-time enforcement telemetry comparing prosecution rates across all movement types to verify non-discriminatory application.
+
+#### **[IV-3] State-Sponsored Export Response Doctrine**
+- **Original ID:** DP-IV-3
+- **Priority:** P1
+- **Source Section:** §4.2 in [09-competing-legal-orders-ideological-violence-priority-gap.md](file:///d:/GitHub/Algorapolis/research/priority-gaps/09-competing-legal-orders-ideological-violence-priority-gap.md)
+- **Integration Target:** Layer 6 Security Kernel — attribution-graded proxy neutralization
+
+Establishing an attribution-graded interface between criminal law, financial counter-intelligence, and foreign defense to neutralize state-directed proxy networks (e.g., IRGC, GRU Unit 29155) without profiling domestic faith communities.
+
+#### **[IV-4] Dual-Key Network Surveillance**
+- **Original ID:** DP-IV-4
+- **Priority:** P1
+- **Source Section:** §4.2 in [09-competing-legal-orders-ideological-violence-priority-gap.md](file:///d:/GitHub/Algorapolis/research/priority-gaps/09-competing-legal-orders-ideological-violence-priority-gap.md)
+- **Integration Target:** Layer 6 Security Kernel — concurrent judicial/civilian oversight
+
+Surveillance targeting suspected violent ideological networks requires concurrent authorization from both a judicial officer and an independent civilian tribunal. Standing identity-based surveillance units are prohibited.
+
+#### **[IV-5] Funnel Telemetry & Graduated Response**
+- **Original ID:** DP-IV-5
+- **Priority:** P2
+- **Source Section:** §4.2 in [09-competing-legal-orders-ideological-violence-priority-gap.md](file:///d:/GitHub/Algorapolis/research/priority-gaps/09-competing-legal-orders-ideological-violence-priority-gap.md)
+- **Integration Target:** Layer 6 Security Kernel — referral funnel public transparency
+
+Extremism referral programs (e.g., UK Prevent models) must publish full funnel telemetry (referrals vs. actual adoptions) and carry mandatory sunsets to prevent systemic noise and false profiling.
+
+#### **[IV-6] Engineered Exposure Guarantee**
+- **Original ID:** DP-IV-6
+- **Priority:** P2
+- **Source Section:** §4.2 in [09-competing-legal-orders-ideological-violence-priority-gap.md](file:///d:/GitHub/Algorapolis/research/priority-gaps/09-competing-legal-orders-ideological-violence-priority-gap.md)
+- **Integration Target:** Layer 6 Security Kernel — immutable whistleblower & audit pathways
+
+Deployed intelligence mechanisms must incorporate immutable audit trails and whistleblower protections to ensure covert state operations inside democratic polities are exposed.
+
+### Narrative Architecture Domain Principles
+
+#### **[NA-1] Narrative Integrity Metric Mandate**
+- **Original ID:** DP-NA-1
+- **Priority:** P1
+- **Source Section:** §4 in [13-narrative-infrastructure-deeper-research.md](file:///d:/GitHub/Algorapolis/research/studies/deeper-research/13-narrative-infrastructure-deeper-research.md)
+- **Integration Target:** Layer 7 Culture/Information & SLE — 18th NDT metric mandate
+
+Formally establishing narrative_integrity as an 18th NDT metric in the Sovereign Logic Engine (SLE). Computed across four sub-indices: Source Diversity (0.30), Amplification Transparency (0.25), Provenance Coverage (0.25), and Trust Calibration (0.20).
+
+#### **[NA-2] Anti-Conviction-Engineering Rule (The Russell Rule)**
+- **Original ID:** DP-NA-2
+- **Priority:** P1
+- **Source Section:** §4 in [13-narrative-infrastructure-deeper-research.md](file:///d:/GitHub/Algorapolis/research/studies/deeper-research/13-narrative-infrastructure-deeper-research.md)
+- **Integration Target:** Layer 7 Culture/Information & Layer 3 Governance — anti-manipulation lock
+
+Absolute prohibition on any state agency, political organization, or commercial platform deploying mass-psychology shaping techniques while concealing the origin, financing, or algorithmic mechanism of generation.
+
+#### **[NA-3] Provenance Infrastructure Mandate**
+- **Original ID:** DP-NA-3
+- **Priority:** P1
+- **Source Section:** §4 in [13-narrative-infrastructure-deeper-research.md](file:///d:/GitHub/Algorapolis/research/studies/deeper-research/13-narrative-infrastructure-deeper-research.md)
+- **Integration Target:** Layer 7 Culture/Information — C2PA cryptographic metadata
+
+Mandating C2PA-compliant cryptographic provenance metadata on all official state communications and civic news platforms. Unverified synthetic content must be explicitly flagged at rendering.
+
+#### **[NA-4] Amplification Transparency**
+- **Original ID:** DP-NA-4
+- **Priority:** P1
+- **Source Section:** §4 in [13-narrative-infrastructure-deeper-research.md](file:///d:/GitHub/Algorapolis/research/studies/deeper-research/13-narrative-infrastructure-deeper-research.md)
+- **Integration Target:** Layer 7 Culture/Information — ranking engine audit APIs
+
+Platform ranking engines must publish their amplification parameters, shadow-ban logs, and manual interventions via open API for independent civil society audit.
+
+#### **[NA-5] Dual-Failure Narrative Governance**
+- **Original ID:** DP-NA-5
+- **Priority:** P1
+- **Source Section:** §4 in [13-narrative-infrastructure-deeper-research.md](file:///d:/GitHub/Algorapolis/research/studies/deeper-research/13-narrative-infrastructure-deeper-research.md)
+- **Integration Target:** Layer 7 Culture/Information — symmetric state/platform violation checks
+
+State media consolidation (e.g., KESMA models) and opaque corporate platform manipulation are treated as symmetric constitutional violations, triggering immediate independent judicial review.
+
+#### **[NA-6] Press-Access Constitutional Floor**
+- **Original ID:** DP-NA-6
+- **Priority:** P2
+- **Source Section:** §4 in [13-narrative-infrastructure-deeper-research.md](file:///d:/GitHub/Algorapolis/research/studies/deeper-research/13-narrative-infrastructure-deeper-research.md)
+- **Integration Target:** Layer 7 Culture/Information — viewpoint-neutral press access
+
+Mandating content-neutral, transparent credentialing for journalists and prohibiting state agencies from retaliating against critical news outlets through access bans or regulatory leverage.
+
+#### **[NA-7] Technique-Inoculation Substrate**
+- **Original ID:** DP-NA-7
+- **Priority:** P2
+- **Source Section:** §4 in [13-narrative-infrastructure-deeper-research.md](file:///d:/GitHub/Algorapolis/research/studies/deeper-research/13-narrative-infrastructure-deeper-research.md)
+- **Integration Target:** Layer 7 Culture/Information & Layer 5 Education — prebunking infrastructure
+
+Establishing public prebunking and digital media-literacy infrastructure to inoculate citizens against disinformation techniques without censoring speech. Modeled on Finland's #1 global media literacy framework.
+
+#### **[NA-8] Narrative Sovereignty Upgrade**
+- **Original ID:** DP-NA-8
+- **Priority:** P2
+- **Source Section:** §4 in [13-narrative-infrastructure-deeper-research.md](file:///d:/GitHub/Algorapolis/research/studies/deeper-research/13-narrative-infrastructure-deeper-research.md)
+- **Integration Target:** Layer 7 Culture/Information — DP-IS-8 upgrade
+
+Upgrading DP-IS-8 (Information Sovereignty) by integrating narrative capture metrics, media plurality indices, and foreign covert influence detection.
+

@@ -123,11 +123,12 @@ Genesis is the phase of specification, community formation, and intellectual gro
 | Complete specification | Parts I–XIII, Sections 1–77 | ✅ Complete |
 | Open-source repository | Manifesto, framework, research, and case studies | ✅ Complete |
 | Research studies and deeper research portfolio | Studies 01–20 and Simulation Findings Deeper Research collection | ✅ Complete |
-| Priority Gaps Research portfolio | Parts I–V and GitHub Integration Guide | ✅ Complete |
-| Deeper Research Integration Portfolio | Institutional Trust, Information Warfare, and Economic V2 papers integrated | ✅ Complete |
-| Civilization Simulation V4 | Portable Python suite, 28 charts, and ReportLab PDF | ✅ Complete |
+| Priority Gaps Research portfolio | Parts I–V, Part VII, Part VIII, and Part IX (Competing Legal Orders & Ideological Violence) | ✅ Complete |
+| Deeper Research Integration Portfolio | Institutional Trust, Information Warfare, Economic V2, and Narrative Infrastructure (Part XIII) papers integrated | ✅ Complete |
+| Civilization Simulation V7 | Portable Python suite, V7 Narrative extension, and verification suite | ✅ Complete |
 | Academic review submissions | Papers submitted to governance, computer science, and political theory venues | Q3 2026 |
-| Case study portfolio | Six case studies (Estonia, Singapore, Taiwan, China, Netherlands, Tanzania) | ✅ Complete |
+| Case study portfolio | 15 case studies (Estonia, Singapore, Taiwan, China, Netherlands, Tanzania, US Deindustrialization, Pakistan Islamization, Iran Export Network, CIA CCF, etc.) | ✅ Complete |
+
 | Tanzania pilot feasibility report | Detailed assessment of legal, technical, and political viability | Q4 2026 |
 | Community of contributors | Active external contributors engaging with the specification | Ongoing |
 

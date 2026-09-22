@@ -265,8 +265,9 @@ algorapolis/
 │   │       ├── 09-information-warfare-deeper-research.md
 │   │       ├── 10-economic-architecture-v2-deeper-research.md
 │   │       ├── 11-education-values-transmission-deeper-research.md
-│   │       └── 12-education-production-pipeline-deeper-research.md  # Part VIII — DP-EP series
-│   ├── priority-gaps/      # Priority Gaps Research (Parts I–VIII + Integration Guide)
+│   │       ├── 12-education-production-pipeline-deeper-research.md  # Part VIII — DP-EP series
+│   │       └── 13-narrative-infrastructure-deeper-research.md       # Part XIII — DP-NA series
+│   ├── priority-gaps/      # Priority Gaps Research (Parts I–IX + Integration Guide)
 │   │   ├── README.md
 │   │   ├── 01-information-sovereignty-priority-gap-research.md
 │   │   ├── 02-monetary-systems-priority-gap-research.md
@@ -275,12 +276,18 @@ algorapolis/
 │   │   ├── 05-wealth-transfer-generational-wealth-priority-gap-research.md
 │   │   ├── 06-github-integration-guide.md
 │   │   ├── 07-family-social-fabric-priority-gap-research.md
-│   │   └── 08-productive-capacity-industrial-sovereignty-priority-gap-research.md  # Part VIII
+│   │   ├── 08-productive-capacity-industrial-sovereignty-priority-gap-research.md  # Part VIII
+│   │   └── 09-competing-legal-orders-ideological-violence-priority-gap.md          # Part IX
 │   └── case-studies/       # Comparative studies (Estonia, Singapore, Taiwan, Kibbutz, Norway, Soviet,
-│                           #   US deindustrialization, China industrial overmatch, WWII arsenal, etc.)
+│                           #   US deindustrialization, China industrial overmatch, WWII arsenal,
+│                           #   Pakistan Islamization, Iran export network, CIA CCF, etc.)
 │       ├── 10-us-deindustrialization-china-dependency.md
 │       ├── 11-china-industrial-overmatch.md
-│       └── 12-wwii-arsenal-mobilization.md
+│       ├── 12-wwii-arsenal-mobilization.md
+│       ├── 13-pakistan-islamization-ladder.md
+│       ├── 14-iran-ideological-export-network.md
+│       └── 15-cia-congress-for-cultural-freedom.md
+
 │
 ├── docs/                   # Primary Documentation & Civic Guides
 │   ├── Algorapolis.docx    # The full, comprehensive 200+ page primary text

@@ -359,3 +359,25 @@ Every quantitative input entering sovereign decision logic in this domain carrie
 
 ### Protectionist Capture Circuitry
 Every sufficiency instrument — register listing, ladder escalation, capacity guarantee, reserve build, export restriction — carries the eight-point circuitry (DP-PC-9): sunset-and-fresh-reauthorization within five years (supermajority for extension beyond one term, with a fresh CCI score required for renewal); adjudicated security justification through the independent chamber (no agency self-certification, per the WTO Article XXI lesson); output-contingent incentives only, auto-terminating at cost-parity (the sugar-program prohibition); harm disclosure in the Agora docket; beneficiary-concentration monitors with automatic review triggers (the ~10,000-grower signature); procurement fee-recapture with milestone-linked clawbacks (the F-35 incentive-fee prohibition); stockpile release locks (coded objective triggers — physical interruption or IEA-coordinated emergency — never price management); and anti-monopoly-of-remedy (two or more independent suppliers or technologies per Strategic Register item). Amsden reciprocity — performance milestones, withdrawal on failure, forced exit paths — is the conditionality standard throughout, and the Ujamaa/ISI/zombie-firm record is the specification of what the circuitry exists to prevent. The energy anti-dominance clause (DP-PC-8) rides the same circuitry: coercion-provenance voidability, audited-reserves requirements, and the fixed legitimacy ordering — domestic capacity → diversified market purchases → multilateral pooled mechanisms → sovereign-equal bilateral contracts — never regime-change concessions.
+
+---
+
+## Civic Order, Ideological Security & Narrative Architecture Specifications
+
+### Competing Legal Orders Pre-Emption Engine (Layer 3)
+The SLE implements the **Ontario Pre-Emption Engine (DP-CLO-1..8)**: (1) **Pre-Emption Register** — automatically scans legislative proposals, contract templates, and municipal bylaws for provisions attempting to establish parallel faith-based or ideologically binding legal jurisdictions (family law, criminal penalties, apostasy enforcement), voiding them at announcement. (2) **Mediation Nullification Layer** — invalidates any contract or tribunal award attempting to make religious/ideological mediation legally binding in civic courts. (3) **Exit-Rights Firewall** — enforces zero-cost legal, economic, and physical exit pathways from any protected religious order, automatically nullifying any administrative or status consequences of apostasy. (4) **Exemption Clock & Demographic Rescoring** — tracks statutory accommodations, auto-expiring them on a fixed clock and re-scoring them against projected population shares to prevent non-reversible exemption ratchets.
+
+### Ideological Violence Threshold Solver (Layer 6)
+The SLE implements the **Brandenburg-Holder Threshold Solver (DP-IV-1..6)**: (1) **Brandenburg-Holder Line Classifier** — restricts security intervention strictly to material coordination, funding, preparation, and execution of violence, ensuring pure speech and theological belief remain protected. (2) **Threat-Agnostic Telemetry Audit** — tracks enforcement actions across all ideology classes (Islamist, Far-Right, Ethno-Nationalist, State-Sponsored Proxies) and publishes real-time symmetry ratios. (3) **Dual-Key Surveillance Authorizer** — requires concurrent cryptographic authorization from both a judicial officer and an independent civilian tribunal before any surveillance targeting suspected violent ideological networks can activate. (4) **State-Proxy Interface Module** — interfaces with financial counter-intelligence to intercept state-sponsored proxy transfers while preventing domestic faith-community profiling.
+
+### Layer 7 Narrative Integrity NDT Substrate (Layer 7)
+The NDT calculates `narrative_integrity` as an 18th constitutional metric:
+$$NI = 0.30 \cdot SD + 0.25 \cdot AT + 0.25 \cdot PC + 0.20 \cdot TC$$
+Where:
+- $SD$ = Source Diversity Index (measuring news concentration and media plurality).
+- $AT$ = Amplification Transparency Ratio (share of platform recommendation engines providing open API audit logs).
+- $PC$ = Provenance Coverage (share of public media carrying verified C2PA cryptographic metadata).
+- $TC$ = Trust Calibration (measuring the alignment between citizen institutional trust and verified platform transparency).
+
+The Substrate enforces the **Russell Anti-Conviction-Engineering Rule (DP-NA-2)**: detecting mass psychological shaping operations, flagging unverified synthetic content, and triggering independent judicial review if state narrative consolidation (e.g., KESMA models) or platform opacity exceeds constitutional thresholds.
+

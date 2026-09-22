@@ -238,4 +238,14 @@ Full architecture deployment at national scale. Constitutional locks formally en
 
 ---
 
+## Civic Order & Narrative Integrity Architecture (Layer 3 & Layer 7)
+
+The operational architecture binds Layer 3 (Governance) and Layer 7 (Culture/Information) against parallel legal capture and conviction engineering:
+1. **Ontario Pre-Emption Engine (Layer 3):** Scans legislative proposals and contracts, automatically voiding parallel faith-based arbitration and faith-graded citizenship instruments at the announcement stage before institutionalization (`DP-CLO-1..8`).
+2. **Brandenburg-Holder Threshold Solver (Layer 6 & Layer 3):** Restricts security intervention strictly to material coordination, funding, and execution of violence (`DP-IV-1..6`), preserving theological belief while neutralizing state-sponsored proxy export networks.
+3. **Glass-Box Narrative Substrate (Layer 7):** Mandates C2PA cryptographic provenance, open API amplification transparency, media-literacy technique inoculation, and press-access floors (`DP-NA-1..8`), calculating `narrative_integrity` as an 18th constitutional metric.
+
+---
+
 *"The architecture that survives is the one that holds both logic and emotion — not in compromise, but in creative tension."*
+

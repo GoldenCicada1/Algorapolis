@@ -397,3 +397,13 @@ This bibliography compiles every primary source cited in the Algorapolis civiliz
 | WWF (2024). *Living Planet Report 2024*. WWF International. | Biennial report documenting average 69% decline in monitored wildlife populations globally. |
 | WWF. (2024). *Living Planet Report 2024*. World Wildlife Fund. | Living Planet Index metrics documenting 73% average decline in vertebrate populations. |
 | Ziter, C.D. et al. (2019). "Scale-dependent interactions between tree canopy cover and impervious surfaces reduce daytime urban heat during summer." *PNAS*, 116(15), 7575–7580. | Empirical models showing non-linear temperature reductions from urban tree canopy density. |
+| Boyd, Marion (2004). *Dispute Resolution in Family Law: Protecting Choice, Promoting Inclusion*. Ontario Ministry of the Attorney General. | Canadian legal reform report founding the Ontario pre-emption precedent against parallel faith-based arbitration. |
+| Braden, Thomas (1967). "I'm glad the CIA is immoral." *Saturday Evening Post*, May 20, 1967. | Primary historical confession documenting CIA covert funding of the Congress for Cultural Freedom. |
+| Church Committee (1976). *Final Report of the Select Committee to Study Governmental Operations with Respect to Intelligence Activities*, Book X & XII. U.S. Senate. | Congressional declassification report exposing Operation MOCKINGBIRD and CIA cultural media manipulation. |
+| Humanists International (2021). *Freedom of Thought Report: Freedom of Thought, Expression and Religion Worldwide*. | Empirical global database tracking apostasy and blasphemy laws across 196 states. |
+| Macha, Goodluck J. (2026). *Algorapolis Research Dossier: Competing Legal Orders, Ideological Violence & Narrative Control*. | Master research dossier establishing the three-front threat model, Ontario rule, Brandenburg-Holder line, and glass-box provenance. |
+| Pew Research Center (2013/2019). *The World's Muslims: Religion, Politics and Society*; *Global Restrictions on Religion*. | Comprehensive demographic and polling data on global sharia support, apostasy penalties, and blasphemy laws. |
+| Russell, Bertrand (1951). *The Impact of Science on Society*. Allen & Unwin. | Philosophical treatise warning against mass-psychology shaping and scientific conviction engineering. |
+| Saunders, Frances Stonor (1999). *The Cultural Cold War: The CIA and the World of Arts and Letters*. New Press. | Definitive historical monograph detailing CIA covert cultural operations and journal subsidies. |
+| Vosoughi, S., Roy, D., & Aral, S. (2018). "The spread of true and false news online." *Science*, 359(6380), 1146-1151. | Empirical study of 126,000 rumor cascades demonstrating a +70% reshare advantage for false news over true news on digital platforms. |
+

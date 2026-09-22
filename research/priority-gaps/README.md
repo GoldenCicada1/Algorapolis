@@ -18,7 +18,8 @@ research/priority-gaps/
 ├── 05-wealth-transfer-generational-wealth-research.md   ← Part V: Wealth Transfer (12 DPs)
 ├── 06-github-integration-guide.md                      ← Repository Integration Specification
 ├── 07-family-social-fabric-priority-gap-research.md    ← Part VII: Family & Social Fabric (12 DPs)
-└── 08-productive-capacity-industrial-sovereignty-priority-gap-research.md  ← Part VIII: Productive Capacity & Industrial Sovereignty (12 DPs + 7 ESG registrations)
+├── 08-productive-capacity-industrial-sovereignty-priority-gap-research.md  ← Part VIII: Productive Capacity & Industrial Sovereignty (12 DPs + 7 ESG registrations)
+└── 09-competing-legal-orders-ideological-violence-priority-gap.md  ← Part IX: Competing Legal Orders & Ideological Violence (14 DPs)
 ```
 
 ---
@@ -35,6 +36,7 @@ research/priority-gaps/
 | **VI** | [GitHub Integration Guide](file:///d:/GitHub/Algorapolis/research/priority-gaps/06-github-integration-guide.md) | Cross-referencing specifications, registries, and file structures | — |
 | **VII** | [Family & Social Fabric](file:///d:/GitHub/Algorapolis/research/priority-gaps/07-family-social-fabric-priority-gap-research.md) | Four-vector family locks, parental primacy, formalized intervention thresholds, provision pluralism, Family Integrity Index | Kibbutz, Soviet de-familization, Norway CPS, Romania (BEIP), residential schools, Quebec childcare |
 | **VIII** | [Productive Capacity & Industrial Sovereignty](file:///d:/GitHub/Algorapolis/research/priority-gaps/08-productive-capacity-industrial-sovereignty-priority-gap-research.md) | Two-failure-mode architecture (globalist efficiency trap / autarky-leverage trap), strategic sufficiency without adversarial dominance, criticality registers, adversary-graded caps, intervention ladder, anti-capture circuitry, no-dominance mirror cap | US deindustrialization, China overmatch + NABEP, WWII arsenal, MITI, Germany–Russia gas, Ujamaa/ISI, CHIPS Act |
+| **IX** | [Competing Legal Orders & Ideological Violence](file:///d:/GitHub/Algorapolis/research/priority-gaps/09-competing-legal-orders-ideological-violence-priority-gap.md) | Civic order neutrality boundary, Ontario pre-emption register, Brandenburg-Holder violence line, threat-agnostic symmetry, state proxy neutralization | Pakistan Islamization, Ontario 2005 pre-emption, Israel Haredi exemptions, Iran proxy export network, GRU Unit 29155 |
 
 ---
 
@@ -42,7 +44,8 @@ research/priority-gaps/
 
 - **Sovereign Logic Engine (SLE)** — Design Principles (DPs) from these papers define constitutional constraints, algorithmic checks, and rules-based logic embedded in the engine's core operations.
 - **National Digital Twin (NDT)** — The research specifies tracking layers, simulation modules, and real-time dashboards to model biospheric, monetary, and demographic metrics.
-- **Design Principles Registry** — All 91 new design principles from Parts I–V, Part VII, and Part VIII (including the Study 16 DP-ESG registration) are compiled and mapped to their framework targets in [deeper-research/06-design-principles-registry.md](../studies/deeper-research/06-design-principles-registry.md).
+- **Design Principles Registry** — All 113 new design principles from Parts I–V, Part VII, Part VIII, and Part IX (including the Study 16 DP-ESG registration and DP-NA narrative series) are compiled and mapped to their framework targets in [deeper-research/06-design-principles-registry.md](../studies/deeper-research/06-design-principles-registry.md).
+
 
 ---
 

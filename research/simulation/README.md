@@ -11,8 +11,11 @@ This directory contains the civilization simulation engine, datasets, pre-render
 ```
 research/simulation/
 ├── README.md                          ← You are here
-├── simulation_engine_v4.py            ← Runs 100-year, 10-village Monte Carlo simulation
+├── simulation_engine_v4.py            ← Runs 100-year, 10-village Monte Carlo simulation (15 metrics)
 ├── simulation_engine_v5_family.py     ← V5 family extension (16th metric, 3 regimes, 5 shocks)
+├── simulation_engine_v6_industrial.py ← V6 industrial extension (17th metric, 3 trade regimes)
+├── simulation_engine_v7_narrative.py  ← V7 narrative extension (18th metric, 3 narrative regimes)
+├── verify_simulation_v7.py            ← Verification suite for V7 simulation engine
 ├── visualization_engine_v4.py         ← Generates 28 publication-quality charts
 ├── generate_report_v4.py              ← Builds the 33-page ReportLab PDF report
 ├── Algorapolis_Simulation_Report_V4.pdf← Completed pre-rendered PDF report
@@ -42,9 +45,10 @@ The simulation operates as a discrete-time, agent-based model with annual steps 
 * **Anarcho-Syndicalism:** Worker-managed; high equity, but coordination bottlenecks.
 * **Network State:** Digital-native; high innovation, but vulnerable to external shocks.
 
-### 2. 16 Civilization Metrics (V4 + V5)
-The system tracks civilizational development across 16 dimensions (15 in V4 baseline, plus `family_integrity` in V5):
-`prosperity`, `demography`, `social_classes`, `equity`, `media_and_information`, `security`, `infrastructure`, `resources`, `agriculture`, `wildlife_and_ecology`, `monetary_system`, `technology`, `sustainability`, `freedom`, `resilience`, and `family_integrity`.
+### 2. 18 Civilization Metrics (V4 Baseline through V7 Narrative)
+The system tracks civilizational development across 18 dimensions:
+`prosperity`, `demography`, `social_classes`, `equity`, `media_and_information`, `security`, `infrastructure`, `resources`, `agriculture`, `wildlife_and_ecology`, `monetary_system`, `technology`, `sustainability`, `freedom`, `resilience`, `family_integrity` (V5), `industrial_capacity` (V6), and `narrative_integrity` (V7).
+
 
 ---
 
